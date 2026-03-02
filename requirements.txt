@@ -1,0 +1,11 @@
+torch~=2.9.1
+numpy~=2.2.6
+pandas~=2.3.3
+matplotlib~=3.10.7
+seaborn~=0.13.2
+scikit-learn~=1.7.2
+biopython~=1.86
+certifi~=2025.10.5
+transformers~=4.48.1
+sns~=0.1
+tqdm~=4.67.1
